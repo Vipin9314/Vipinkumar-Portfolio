@@ -65,10 +65,10 @@ export const HeroContent = () => {
     <motion.div
       initial="hidden"
       animate="visible"
-      className="flex flex-col lg:flex-row items-center justify-between gap-12 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 pt-28 sm:pt-32 lg:pt-36 w-full max-w-[1440px] mx-auto z-[20]"
+      className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 pt-24 sm:pt-28 lg:pt-36 w-full max-w-[1440px] mx-auto z-[20]"
     >
       {/* Left Column: Intro, Word-by-Word Name, Summary, CTAs, Stats */}
-      <div className="w-full lg:w-[58%] flex flex-col gap-4 justify-center text-center lg:text-start">
+      <div className="order-2 lg:order-1 w-full lg:w-[58%] flex flex-col gap-4 justify-center text-center lg:text-start">
         <motion.div
           variants={slideInFromTop}
           className="Welcome-box py-[8px] px-[14px] border border-sky-500/40 mx-auto lg:mx-0"
@@ -181,12 +181,12 @@ export const HeroContent = () => {
         </div>
       </div>
 
-      {/* Right Column: Executive Bench Sales Profile Showcase Card */}
+      {/* Right Column: Executive Bench Sales Profile Showcase Card (shown first on mobile) */}
       <motion.div
         initial={{ opacity: 0, scale: 1.15, y: 20 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         transition={{ duration: 0.95, delay: 0.4, ease: zoomOutEase }}
-        className="w-full max-w-[430px] lg:w-[40%] flex justify-center items-center"
+        className="order-1 lg:order-2 w-full max-w-[430px] lg:w-[40%] flex justify-center items-center"
       >
         <div className="relative w-full">
           {/* Outer glowing gradient aura */}
